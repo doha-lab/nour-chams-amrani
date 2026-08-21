@@ -37,15 +37,3 @@ document.getElementById('bookingForm').addEventListener('submit', function(e){
 
   window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + msg, '_blank');
 });
-
-// Suivi de colis -> envoie le numéro de suivi sur WhatsApp
-document.getElementById('trackBtn').addEventListener('click', function(){
-  const trackingNumber = document.getElementById('trackingInput').value;
-  let trackMsg = 'Bonjour, je souhaite suivre mon colis.%0A';
-  if (trackingNumber) {
-    trackMsg += 'Numéro de suivi : ' + encodeURIComponent(trackingNumber);
-  } else {
-    trackMsg += 'Pouvez-vous me donner l\'état de mon envoi ?';
-  }
-  window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + trackMsg, '_blank');
-});
